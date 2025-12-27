@@ -12,6 +12,7 @@ body {
     border-radius: 8px;
     padding: 30px 10px 30px 10px;
     width: 50%;
+    height: 300px;
     margin: 30px auto;
     background-color: #1B244A;
     display: flex;
