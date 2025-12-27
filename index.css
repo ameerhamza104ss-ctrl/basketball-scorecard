@@ -1,0 +1,58 @@
+@font-face {
+    font-family: CursedTimer;
+    src: url(CursedTimerUlil-Aznm.ttf);
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    border-radius: 8px;
+    padding: 30px 10px 30px 10px;
+    width: 50%;
+    margin: 30px auto;
+    background-color: #1B244A;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.title{
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #EEEEEE;
+}
+
+.scoreboard{
+    border-radius: 5px;
+    margin: 10px auto 0px auto;
+    width: 85px;
+    height: 60px;
+    color: #F94F6D;
+    background: #080001;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: CursedTimer;
+}
+
+button{
+    margin-top: 10px;
+    font-family: CursedTimer;
+    font-size: 10px;
+    color: #9AABD8;
+    width: 25px;
+    height: 25px;
+    background: #1B244A;
+    border: 2px solid #9AABD8;
+    border-radius: 3px;
+}
+
+.reset-btn{
+    width: 80px;
+    height: 40px;
+    font-size: larger;
+}
